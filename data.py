@@ -74,14 +74,6 @@ P = [
   txt={"es":"Desarrollada en dos niveles, esta propuesta explora una composición de doble cubierta, incorporando una claraboya central y dos aperturas laterales en el nivel superior. Estos elementos favorecen la entrada de luz natural y la circulación del aire, integrando estrategias bioclimáticas desde la concepción arquitectónica para mejorar el confort térmico y mantener espacios interiores más frescos.",
        "en":"A two-level cabin with a double roof, a central skylight and two side openings on the upper floor. They bring in daylight and let air flow, building bioclimatic strategies into the design from the start for better thermal comfort and cooler interiors.",
        "fr":"Une cabane sur deux niveaux à double toiture, avec un puits de lumière central et deux ouvertures latérales à l'étage. Elles font entrer la lumière naturelle et circuler l'air : des stratégies bioclimatiques pensées dès la conception pour plus de confort thermique et des intérieurs plus frais."}),
- dict(id="calima", cat="diseno", lat=3.885, lng=-76.500, imgs=["../tortuga-concepto","../lago-concepto"],
-  t="Cabañas Lago Calima", loc="Lago Calima, Valle", area="", y="2026",
-  st={"es":"En diseño","en":"In design","fr":"En conception"},
-  mat={"es":"Bambú · biomímesis","en":"Bamboo · biomimicry","fr":"Bambou · biomimétisme"},
-  sub={"es":"Diseño arquitectónico | Formas inspiradas en el paisaje","en":"Architectural design | Forms drawn from the landscape","fr":"Conception architecturale | Formes inspirées du paysage"},
-  txt={"es":"Cabañas en proceso de diseño. Sus cubiertas parten de formas observadas en el lugar: el caparazón de la tortuga, la flor de loto y las líneas del paisaje del lago.",
-       "en":"Cabins in design. Their roofs start from forms observed on site: a turtle's shell, the lotus flower and the lines of the lake landscape.",
-       "fr":"Cabanes en cours de conception. Leurs toitures partent de formes observées sur place : la carapace de la tortue, la fleur de lotus et les lignes du paysage du lac."}),
 ]
 
 P.append(dict(id="villereal", region="eu", cat="taller", lat=44.636, lng=0.743, imgs=[],

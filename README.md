@@ -75,7 +75,7 @@ El sitio se publica con **Vercel** conectado a este repositorio: cada cambio en 
 - Textos de presentación de Santiago y José
 - Revisar las traducciones al inglés y al francés
 - Confirmar la ubicación de cada proyecto en el mapa (hoy: municipio aproximado, `lat`/`lng` en data.py)
-- Texto definitivo de *Cabañas Lago Calima* y área de Baños Tierrita Linda
+- Cabañas Lago Calima: quitado hasta tener más fotos. Área de Baños Tierrita Linda
 - Cifras reales (m² construidos, personas formadas) si el equipo quiere mostrarlas
 - Tienda (libro, camisas) y enlaces a las demás redes sociales
 - Poner el dominio definitivo en `SITE` (build.py) para que la vista previa al compartir funcione en todas las apps

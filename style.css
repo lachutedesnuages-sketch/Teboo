@@ -378,3 +378,9 @@ dialog{margin:auto;position:fixed;inset:0}
 }
 .ig-grid[hidden]{display:none}
 .sk-instagram-feed{min-height:200px}
+/* espacios entre secciones más cortos (dic. 2026) */
+section.proceso{padding-bottom:40px}
+#proyectos{padding-top:80px;padding-bottom:60px}
+#cursos{padding-top:80px;padding-bottom:70px}
+#instagram{padding-top:80px}
+@media (max-width:900px){section.proceso{padding-bottom:24px}#proyectos{padding-top:56px;padding-bottom:40px}#cursos{padding-top:56px;padding-bottom:48px}#instagram{padding-top:56px}}
