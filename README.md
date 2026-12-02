@@ -66,7 +66,7 @@ El sitio se publica con **Vercel** conectado a este repositorio: cada cambio en 
 
 ## Pendiente
 
-- **Instagram en vivo**: crear una cuenta gratuita en behold.so, conectar @teboo_arch y pegar el Feed ID en `BEHOLD_ID` (build.py). Mientras tanto se muestra una cuadrícula fija que lleva al perfil
+- Instagram en vivo con SociableKit (`SK_IG` en build.py). Si el widget no carga, aparece la cuadrícula fija
 - Fotos y texto del taller de Villeréal (2025): hoy aparece “Fotos y descripción próximamente”
 - Apellidos y descripciones de Anaïs y Angie (`team3` en build.py)
 

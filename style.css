@@ -376,3 +376,5 @@ dialog{margin:auto;position:fixed;inset:0}
   .ws-learn ol{grid-template-columns:1fr 1fr}
   .ws-card{padding:24px}
 }
+.ig-grid[hidden]{display:none}
+.sk-instagram-feed{min-height:200px}

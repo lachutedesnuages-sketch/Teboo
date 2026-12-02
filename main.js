@@ -160,10 +160,8 @@ if (lb) {
   });
 }
 
-// Instagram en vivo (opcional): si build.py tiene BEHOLD_ID, se carga el feed real de @teboo_arch
-const feed = document.querySelector('.ig-feed[data-behold]');
-if (feed && feed.dataset.behold) {
-  const w = document.createElement('behold-widget'); w.setAttribute('feed-id', feed.dataset.behold);
-  const sc = document.createElement('script'); sc.type = 'module'; sc.src = 'https://w.behold.so/widget.js';
-  feed.innerHTML = ''; feed.appendChild(w); document.head.appendChild(sc);
-}
+// Instagram en vivo (SociableKit): si el widget no carga en 8 s, se muestra la cuadrícula fija
+const sk = document.querySelector('.sk-instagram-feed');
+if (sk) setTimeout(() => {
+  if (!sk.querySelector('img')) { sk.remove(); const g = document.querySelector('.ig-grid'); if (g) g.hidden = false; }
+}, 8000);
