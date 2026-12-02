@@ -1,6 +1,6 @@
 # Teboo — Sitio web
 
-Sitio web de **Teboo (Terra + Bamboo)**, estudio colombiano de arquitectura e ingeniería especializado en construcción sostenible con bambú, tierra y materiales naturales.
+Sitio web de **Teboo (Terra + Bamboo)**, estudio colombiano de arquitectura y construcción especializado en construcción sostenible con bambú, tierra y materiales naturales.
 
 Es la versión web del portafolio 2026. La estructura y los textos salen del tablero de Miro del equipo (sección *Sitio web ideas*) y de la propuesta *Estructura estratégica del sitio web*.
 
@@ -11,12 +11,14 @@ Es la versión web del portafolio 2026. La estructura y los textos salen del tab
 | Sección | Contenido |
 |---|---|
 | **Inicio** | Video de dron en bucle, frase principal, presentación corta y fotos de obra |
-| **Cómo trabajamos** | Los cuatro principios: materiales vivos, precisión digital, impacto positivo, aprender construyendo |
-| **Quiénes somos** | Presentación, filosofía, equipo y “Del boceto a la obra” (bocetos de inspiración) |
-| **Portafolio** | Índice de proyectos con filtro Construcción / Diseño, ficha técnica de cada proyecto y galería de obra |
+| **Equipo** | Presentación, Santiago y Jose, botón “Conocer más del equipo” (Anaïs, Marie, Angie) y “Del boceto a la obra” |
 | **Servicios** | Masterplanning & eco resorts, arquitectura residencial, diseño paramétrico y 3D, construcción especializada |
-| **Formaciones** | Talleres de bioconstrucción, taller de maquetas y diario de obra |
-| **Contacto** | Botón directo a WhatsApp y formulario (tipo de obra, terreno, lugar, presupuesto) que prepara el mensaje |
+| **Proyectos** | Dos mapas (Colombia y Europa) con filtro Construcción / Taller / Diseño, lista y ficha de cada proyecto |
+| **Cursos** | Talleres de bioconstrucción, enlace a la página de talleres y botón “Quiero organizar un taller” |
+| **Instagram** | Últimas fotos de @teboo_arch |
+| **Contacto** | Botón directo a WhatsApp y formulario que prepara el mensaje |
+
+Página aparte **/talleres/** (también `en/talleres/` y `fr/talleres/`): próximos talleres, talleres realizados con galería (San José 2026, Villeréal 2025), qué se aprende y “Quiero organizar un taller”. Los talleres se editan en `ws_list` dentro de `build.py`.
 
 ![Introducción y fotos de obra](docs/intro.jpg)
 
@@ -63,6 +65,10 @@ python3 -m http.server 8000
 El sitio se publica con **Vercel** conectado a este repositorio: cada cambio en la rama `main` se publica solo en un minuto. No hay comando de compilación (proyecto “Other”, directorio raíz).
 
 ## Pendiente
+
+- **Instagram en vivo**: crear una cuenta gratuita en behold.so, conectar @teboo_arch y pegar el Feed ID en `BEHOLD_ID` (build.py). Mientras tanto se muestra una cuadrícula fija que lleva al perfil
+- Fotos y texto del taller de Villeréal (2025): hoy aparece “Fotos y descripción próximamente”
+- Apellidos y descripciones de Anaïs y Angie (`team3` en build.py)
 
 - Fotos JPG de cada proyecto (las del Drive están en RAW .CR3)
 - Más videos de dron cortos (menos de 10 MB) para montar los mejores momentos en la portada

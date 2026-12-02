@@ -2,7 +2,7 @@
 # cat: "construccion" (rojo en el mapa), "taller" (verde), "diseno" (ocre)
 # lat/lng: ubicación aproximada (municipio o vereda), no la dirección exacta.
 P = [
- dict(id="cocina", cat="construccion", lat=3.418, lng=-76.640, imgs=["cocina-6","cocina-1","cocina-2","cocina-7","cocina-4","cocina-5","cocina-render"],
+ dict(id="cocina", region="co", cat="construccion", lat=3.418, lng=-76.640, imgs=["cocina-6","cocina-1","cocina-2","cocina-7","cocina-4","cocina-5","cocina-render-a","cocina-render-b"],
   t="La Cocina de Gaia", loc="Farallones de Cali", area="35 m²", y="2024",
   st={"es":"Construido","en":"Built","fr":"Construit"},
   mat={"es":"Bambú · cubierta orgánica","en":"Bamboo · organic roof","fr":"Bambou · toiture organique"},
@@ -18,7 +18,7 @@ P = [
   txt={"es":"Este proyecto propone un espacio de encuentro comunitario a partir de una estructura de geometría ortogonal, donde el bambú se convierte en el protagonista arquitectónico. Su combinación con otros elementos y materiales naturales aporta calidez, ligereza y una expresión estética particular, demostrando cómo los sistemas constructivos tradicionales pueden dar lugar a espacios funcionales, acogedores y con identidad propia.",
        "en":"A community meeting space built on an orthogonal structure in which bamboo becomes the architectural protagonist. Combined with other natural materials, it brings warmth, lightness and a distinctive character, showing how traditional building systems can create functional, welcoming spaces with their own identity.",
        "fr":"Un lieu de rencontre communautaire construit sur une structure orthogonale où le bambou devient le protagoniste de l'architecture. Associé à d'autres matériaux naturels, il apporte chaleur, légèreté et caractère, et montre comment les techniques de construction traditionnelles peuvent créer des espaces fonctionnels, accueillants et singuliers."}),
- dict(id="banos", cat="construccion", lat=2.455, lng=-76.585, imgs=["banos-5","banos-6","banos-1","banos-2","banos-3","banos-4","banos-render"],
+ dict(id="banos", cat="construccion", lat=2.455, lng=-76.585, imgs=["banos-5","banos-6","banos-1","banos-2","banos-3","banos-4","banos-render-a","banos-render-b"],
   t="Baños Tierrita Linda", loc="Popayán, Cauca", area="", y="2025",
   st={"es":"Construido","en":"Built","fr":"Construit"},
   mat={"es":"Bambú rollizo · técnicas mixtas","en":"Round bamboo · mixed techniques","fr":"Bambou rond · techniques mixtes"},
@@ -34,7 +34,7 @@ P = [
   txt={"es":"A partir de una plataforma pentagonal existente, se desarrolló una estructura compuesta por una serie de arcos que convergen en un elemento central de geometría piramidal. Esta configuración permite generar un espacio cubierto y versátil, destinado a acoger diferentes actividades. Su cubierta de formas orgánicas aprovecha la geometría de cinco lados como punto de partida para desarrollar una propuesta arquitectónica singular, donde la estructura y la forma se integran en una misma expresión.",
        "en":"Starting from an existing pentagonal platform, we built a series of arches that meet in a central pyramidal element. The result is a covered, versatile space for many kinds of activities. Its organic roof uses the five-sided geometry as a starting point, so that structure and form become a single expression.",
        "fr":"À partir d'une plateforme pentagonale existante, nous avons construit une série d'arcs qui convergent vers un élément central pyramidal. On obtient un espace couvert et polyvalent, prêt à accueillir toutes sortes d'activités. Sa toiture organique part de la géométrie à cinq côtés pour que structure et forme ne fassent plus qu'un."}),
- dict(id="sanjose", cat="taller", lat=2.540, lng=-76.080, imgs=["sanjose-3","sanjose-4","sanjose-5","sanjose-1","sanjose-2","sanjose-6","sanjose-8","sanjose-render"],
+ dict(id="sanjose", cat="taller", lat=2.540, lng=-76.080, imgs=["sanjose-3","sanjose-4","sanjose-5","sanjose-1","sanjose-2","sanjose-6","sanjose-8","sanjose-render-a","sanjose-render-b","sanjose-render-c"],
   t="Quiosco San José", loc="Inzá, Cauca", area="150 m²", y="2026",
   st={"es":"Taller comunitario","en":"Community workshop","fr":"Atelier communautaire"},
   mat={"es":"Cerchas de bambú","en":"Bamboo trusses","fr":"Fermes en bambou"},
@@ -42,7 +42,7 @@ P = [
   txt={"es":"Este proyecto plantea una estructura de gran escala cuya cubierta se inspira en la silueta de un grano de café, tomando como referencia uno de los elementos más representativos de la identidad campesina del territorio. Su sistema constructivo se basa en cerchas de bambú, una solución que permite desarrollar estructuras de grandes dimensiones de manera eficiente. Además de su propuesta arquitectónica, el proyecto tiene un importante componente social: fue desarrollado mediante un proceso de formación con una comunidad campesina, compartiendo conocimientos y técnicas constructivas que permiten a sus integrantes apropiarse de nuevas herramientas para construir sus propios espacios.",
        "en":"A large-scale structure whose roof is inspired by the outline of a coffee bean, one of the strongest symbols of the region's farming identity. It is built with bamboo trusses, an efficient way to span large spaces. The project also has a strong social side: it was built through a training process with a farming community, sharing skills and techniques so its members can build their own spaces.",
        "fr":"Une structure de grande échelle dont la toiture s'inspire de la silhouette d'un grain de café, l'un des symboles les plus forts de l'identité paysanne de la région. Elle repose sur des fermes en bambou, une solution efficace pour couvrir de grandes portées. Le projet a aussi une forte dimension sociale : il a été construit lors d'une formation avec une communauté paysanne, pour partager savoir-faire et techniques et permettre à chacun de construire ses propres espaces."}),
- dict(id="sanfrancisco", cat="diseno", lat=2.600, lng=-76.095, imgs=["sanfrancisco-1","sanfrancisco-2"],
+ dict(id="sanfrancisco", cat="diseno", lat=2.600, lng=-76.095, imgs=["sanfrancisco-2a","sanfrancisco-2b","sanfrancisco-1"],
   t="Quiosco San Francisco", loc="Inzá, Cauca", area="170 m²", y="2026",
   st={"es":"En diseño","en":"In design","fr":"En conception"},
   mat={"es":"Cerchas de bambú · geometría espiral","en":"Bamboo trusses · spiral geometry","fr":"Fermes en bambou · géométrie en spirale"},
@@ -50,7 +50,7 @@ P = [
   txt={"es":"El proyecto busca crear un espacio de encuentro para la comunidad de San Francisco, pensado especialmente para las reuniones y actividades que tienen lugar los domingos. Su propuesta estructural retoma el sistema de cerchas de bambú desarrollado en otros proyectos, explorando nuevas posibilidades formales a través de una cubierta inspirada en una geometría espiral. La estructura se organiza alrededor de un árbol existente, que se convierte en el elemento central del diseño y en el punto de conexión entre la arquitectura, la comunidad y el paisaje.",
        "en":"A meeting place for the San Francisco community, designed above all for its Sunday gatherings. It reuses the bamboo truss system from earlier projects and explores new forms through a spiral-inspired roof. The structure is organised around an existing tree, which becomes the heart of the design and the link between architecture, community and landscape.",
        "fr":"Un lieu de rencontre pour la communauté de San Francisco, pensé avant tout pour les réunions et activités du dimanche. Il reprend le système de fermes en bambou d'autres projets et explore de nouvelles formes avec une toiture inspirée d'une spirale. La structure s'organise autour d'un arbre existant, qui devient le cœur du projet et le lien entre architecture, communauté et paysage."}),
- dict(id="flor", cat="diseno", lat=2.520, lng=-76.050, imgs=["flor-1","flor-2"],
+ dict(id="flor", cat="diseno", lat=2.520, lng=-76.050, imgs=["flor-2b","flor-2a","flor-1"],
   t="Cabaña Flor de Cedro", loc="Inzá, Cauca", area="70 m²", y="2025",
   st={"es":"En diseño","en":"In design","fr":"En conception"},
   mat={"es":"Bambú · dos niveles","en":"Bamboo · two levels","fr":"Bambou · deux niveaux"},
@@ -66,7 +66,7 @@ P = [
   txt={"es":"Inspirada en la morfología de este insecto, la propuesta desarrolla una geometría orgánica que busca reinterpretar sus formas y particularidades. Su cubierta incorpora dos claraboyas en la parte posterior, evocando los elementos luminosos característicos del cocuyo y aportando una identidad particular al diseño.",
        "en":"Inspired by the shape of the cocuyo (a Colombian firefly beetle), the cabin reinterprets its forms through an organic geometry. Two skylights at the back of the roof recall the insect's glowing spots and give the design its character.",
        "fr":"Inspirée de la morphologie du cocuyo, un coléoptère lumineux de Colombie, la cabane en réinterprète les formes avec une géométrie organique. Deux puits de lumière à l'arrière de la toiture rappellent les taches lumineuses de l'insecte et donnent au projet son caractère."}),
- dict(id="grande", cat="diseno", lat=6.170, lng=-74.975, imgs=["grande-2","grande-3","grande-4","grande-1"],
+ dict(id="grande", cat="diseno", lat=6.170, lng=-74.975, imgs=["grande-2","grande-1","grande-3","grande-4"],
   t="Cabaña Grande", loc="San Carlos, Antioquia", area="70 m²", y="2025",
   st={"es":"En diseño","en":"In design","fr":"En conception"},
   mat={"es":"Bambú · doble cubierta","en":"Bamboo · double roof","fr":"Bambou · double toiture"},
@@ -83,6 +83,13 @@ P = [
        "en":"Cabins in design. Their roofs start from forms observed on site: a turtle's shell, the lotus flower and the lines of the lake landscape.",
        "fr":"Cabanes en cours de conception. Leurs toitures partent de formes observées sur place : la carapace de la tortue, la fleur de lotus et les lignes du paysage du lac."}),
 ]
+
+P.append(dict(id="villereal", region="eu", cat="taller", lat=44.636, lng=0.743, imgs=[],
+  t="Taller Villeréal", loc="Villeréal, Francia", area="", y="2025",
+  st={"es":"Taller","en":"Workshop","fr":"Atelier"},
+  mat={"es":"Bambú","en":"Bamboo","fr":"Bambou"},
+  sub={"es":"Taller de construcción en bambú | Europa","en":"Bamboo building workshop | Europe","fr":"Atelier de construction en bambou | Europe"},
+  txt={"es":"Fotos y descripción próximamente.","en":"Photos and description coming soon.","fr":"Photos et description bientôt disponibles."}))
 
 GAL = [
  ("p/cocina-6","La Cocina de Gaia",{"es":"Cubierta orgánica sobre una cocina existente · Farallones de Cali","en":"Organic roof over an existing kitchen · Farallones de Cali","fr":"Toiture organique sur une cuisine existante · Farallones de Cali"},"c2 r2"),
