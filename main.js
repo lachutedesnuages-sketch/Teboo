@@ -79,7 +79,7 @@ openP = function (id, from) {
   const m = TX.m;
   const main = imgs.length ? `<img id="mainimg" src="${imgs[0]}" alt="${p.t}">` : `<div class="m-soon">${TX.soon}</div>`;
   mb.innerHTML = `<div class="m"><div class="m-img">${main}${thumbs}</div><div class="m-b"><h2 id="mtitle">${p.t}</h2><p class="sub">${p.sub}</p>
-   <dl><dt>${m.loc}</dt><dd>${p.loc}</dd><dt>${m.area}</dt><dd>${p.area}</dd><dt>${m.y}</dt><dd>${p.y}</dd><dt>${m.st}</dt><dd>${p.st}</dd><dt>${m.mat}</dt><dd>${p.mat}</dd></dl>
+   <dl><dt>${m.loc}</dt><dd>${p.loc}</dd>${p.area ? `<dt>${m.area}</dt><dd>${p.area}</dd>` : ''}<dt>${m.y}</dt><dd>${p.y}</dd><dt>${m.st}</dt><dd>${p.st}</dd><dt>${m.mat}</dt><dd>${p.mat}</dd></dl>
    <p>${p.txt}</p></div></div>`;
   mb.querySelectorAll('.m-th button').forEach(b => b.addEventListener('click', () => {
     mb.querySelector('#mainimg').src = imgs[b.dataset.i];

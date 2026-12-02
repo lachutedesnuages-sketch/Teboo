@@ -91,6 +91,13 @@ P.append(dict(id="villereal", region="eu", cat="taller", lat=44.636, lng=0.743, 
   sub={"es":"Taller de construcción en bambú | Europa","en":"Bamboo building workshop | Europe","fr":"Atelier de construction en bambou | Europe"},
   txt={"es":"Fotos y descripción próximamente.","en":"Photos and description coming soon.","fr":"Photos et description bientôt disponibles."}))
 
+P.append(dict(id="maqueta-cali", cat="taller", lat=3.437, lng=-76.522, imgs=["maqueta-cali-2","maqueta-cali-1","maqueta-cali-4","maqueta-cali-3"],
+  t="Taller de maquetas", loc="Cali, Valle del Cauca", area="", y="2026",
+  st={"es":"Taller realizado","en":"Workshop held","fr":"Atelier réalisé"},
+  mat={"es":"Bambú · esterilla · alambre de cobre","en":"Bamboo · strips · copper wire","fr":"Bambou · lamelles · fil de cuivre"},
+  sub={"es":"Taller de maquetas en bambú | 28 de noviembre","en":"Bamboo model-making workshop | 28 November","fr":"Atelier maquettes en bambou | 28 novembre"},
+  txt={"es":"Una jornada para pensar una estructura con las manos: bocetos, cortes de esterilla y varillas, uniones con alambre de cobre y montaje de una maqueta a escala. Cada participante se llevó su propia maqueta.","en":"A day spent thinking about a structure with your hands: sketches, cutting bamboo strips and rods, copper-wire joints and assembling a scale model. Every participant took home their own model.","fr":"Une journée pour penser une structure avec les mains : croquis, découpe de lamelles et de baguettes, assemblages au fil de cuivre et montage d'une maquette à l'échelle. Chaque participant est reparti avec sa maquette."}))
+
 GAL = [
  ("p/cocina-6","La Cocina de Gaia",{"es":"Cubierta orgánica sobre una cocina existente · Farallones de Cali","en":"Organic roof over an existing kitchen · Farallones de Cali","fr":"Toiture organique sur une cuisine existante · Farallones de Cali"},"c2 r2"),
  ("p/sanjose-5",{"es":"Taller San José","en":"San José workshop","fr":"Atelier San José"},{"es":"Curvando arcos de bambú con la comunidad · Inzá","en":"Bending bamboo arches with the community · Inzá","fr":"Cintrer des arcs en bambou avec la communauté · Inzá"},"r1"),
