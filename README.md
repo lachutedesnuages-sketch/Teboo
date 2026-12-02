@@ -11,12 +11,12 @@ Es la versión web del portafolio 2026. La estructura y los textos salen del tab
 | Sección | Contenido |
 |---|---|
 | **Inicio** | Video de dron en bucle, frase principal, presentación corta y fotos de obra |
-| **Equipo** | Presentación, Santiago y Jose, botón “Conocer más del equipo” (Anaïs, Marie, Angie) y “Del boceto a la obra” |
+| **Equipo** | Presentación, Santiago y Jose, botón “Conocer más del equipo” (Anaïs, Mary, Angie) y “Del boceto a la obra” |
 | **Servicios** | Masterplanning & eco resorts, arquitectura residencial, diseño paramétrico y 3D, construcción especializada |
 | **Proyectos** | Dos mapas (Colombia y Europa) con filtro Construcción / Taller / Diseño, lista y ficha de cada proyecto |
 | **Cursos** | Talleres de bioconstrucción, enlace a la página de talleres y botón “Quiero organizar un taller” |
 | **Instagram** | Últimas fotos de @teboo_arch |
-| **Contacto** | Botón directo a WhatsApp y formulario que prepara el mensaje |
+| **Contacto** | Botón directo a WhatsApp y correo e Instagram |
 
 Página aparte **/talleres/** (también `en/talleres/` y `fr/talleres/`): próximos talleres, talleres realizados con galería (San José 2026, Villeréal 2025), qué se aprende y “Quiero organizar un taller”. Los talleres se editan en `ws_list` dentro de `build.py`.
 
